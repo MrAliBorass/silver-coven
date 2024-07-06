@@ -2,3 +2,4 @@
 
 - 2024-07-06: improve error handling in deploy script
 - 2024-07-06: clean up unused imports
+- 2024-07-06: add events for tracking
