@@ -5,3 +5,4 @@
 - 2024-07-06: add events for tracking
 - 2024-07-07: reduce contract size
 - 2024-07-07: add opensea metadata fields
+- 2024-07-10: bump dependency versions
