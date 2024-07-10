@@ -6,3 +6,4 @@
 - 2024-07-07: reduce contract size
 - 2024-07-07: add opensea metadata fields
 - 2024-07-10: bump dependency versions
+- 2024-07-10: configure hardhat network
