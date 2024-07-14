@@ -9,3 +9,4 @@
 - 2024-07-10: configure hardhat network
 - 2024-07-11: add CI workflow
 - 2024-07-14: add initial project scaffold
+- 2024-07-14: refactor contract for gas efficiency
