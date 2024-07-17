@@ -11,3 +11,4 @@
 - 2024-07-14: add initial project scaffold
 - 2024-07-14: refactor contract for gas efficiency
 - 2024-07-16: add collection config
+- 2024-07-17: add security notes
